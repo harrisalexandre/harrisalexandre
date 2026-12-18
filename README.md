@@ -66,7 +66,6 @@ Produtos no ar, com domínio próprio.
 | [pro-saude](https://github.com/harrisalexandre/pro-saude) | Por Perto ProSaúde: app acessível que aproxima idosos, família e rede de atendimento (React, Supabase). | [Demo](https://harrisalexandre.github.io/pro-saude/) |
 | [qr-code-generator](https://github.com/harrisalexandre/qr-code-generator) | Gerador de QR Code a partir de qualquer link. | [Demo](https://harrisalexandre.github.io/qr-code-generator/) |
 | [arteDescomplicada](https://github.com/harrisalexandre/arteDescomplicada) | Gera pinturas numeradas em SVG a partir de qualquer imagem. | [Demo](https://harrisalexandre.github.io/arteDescomplicada/) |
-| [mundocraft](https://github.com/harrisalexandre/mundocraft) | Projeto em JavaScript com foco em arquitetura escalável. | [Demo](https://harrisalexandre.github.io/mundocraft/) |
 | [eternal-stone-game](https://github.com/harrisalexandre/eternal-stone-game) | Jogo mobile de estratégia contemplativa em C#. | |
 | [o-tabuleiro-de-vasperna](https://github.com/harrisalexandre/o-tabuleiro-de-vasperna) | Ficção interativa com leitura online. | [Ler](https://harrisalexandre.github.io/o-tabuleiro-de-vasperna/) |
 
