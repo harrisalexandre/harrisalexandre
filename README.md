@@ -19,8 +19,8 @@ Engenheiro de software com 4+ anos em integrações (MuleSoft) e back-end, em pr
 | [Por Perto Agenda](https://www.porpertoagenda.com.br) | SaaS de agenda, pacientes e lembretes automáticos no WhatsApp para clínicas e consultórios. Em produção, com cobrança por assinatura. | TypeScript, Supabase, Stripe |
 | [Karatê Santiago](https://www.karatesantiago.com.br/) | Gestão completa de academia: alunos, mensalidades, eventos e app publicado na Play Store. | TypeScript, Supabase, Android |
 | [Alliance Marcas](https://www.alliancemarcas.com.br/) | Site e comunicação de uma empresa de registro de marcas com mais de 600 clientes. | TypeScript, React |
-| Dojo Shotokan Idle | Jogo idle de karatê em arte voxel e pixel. | TypeScript |
-| Devspell | Jogo mobile de magos programadores, em testes fechados na Play Store. | JavaScript |
+| [Dojo Shotokan Idle](https://dojoshotokanidle.com.br) | Jogo idle de karatê em arte voxel e pixel. | TypeScript |
+| [Devspell](https://www.devspell.com.br/) | Jogo mobile de magos programadores, em testes fechados na Play Store. | JavaScript |
 
 ## Código aberto
 
