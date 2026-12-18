@@ -12,24 +12,20 @@
 
 Engenheiro de software com 4+ anos em integrações (MuleSoft) e back-end, em projetos de grande porte nos setores financeiro e logístico: arquitetura de APIs, segurança (OWASP), padrões de integração e práticas ágeis. Fora do trabalho, construo e opero meus próprios produtos, da ideia ao código, do design à publicação.
 
-## Produtos que construí e mantenho
+## Projetos públicos
 
-| Projeto | O que é | Stack |
+| Projeto | O que é | Link |
 |---|---|---|
-| [Por Perto Agenda](https://www.porpertoagenda.com.br) | SaaS de agenda, pacientes e lembretes automáticos no WhatsApp para clínicas e consultórios. Em produção, com cobrança por assinatura. | TypeScript, Supabase, Stripe |
-| [Karatê Santiago](https://www.karatesantiago.com.br/) | Gestão completa de academia: alunos, mensalidades, eventos e app publicado na Play Store. | TypeScript, Supabase, Android |
-| [Alliance Marcas](https://www.alliancemarcas.com.br/) | Site e comunicação de uma empresa de registro de marcas com mais de 600 clientes. | TypeScript, React |
-| [Dojo Shotokan Idle](https://dojoshotokanidle.com.br) | Jogo idle de karatê em arte voxel e pixel. | TypeScript |
-| [Devspell](https://www.devspell.com.br/) | Jogo mobile de magos programadores, em testes fechados na Play Store. | JavaScript |
-
-## Código aberto
-
-- [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site): meu site/portfólio (React, Vite, Tailwind).
-- [editor-markdown](https://github.com/harrisalexandre/editor-markdown): editor de Markdown em TypeScript.
-- [qr-code-generator](https://github.com/harrisalexandre/qr-code-generator): gerador de QR Code.
-- [pro-saude](https://github.com/harrisalexandre/pro-saude) · [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) ([demo](https://harrisalexandre.github.io/sala-certa-cna/)) · [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br) ([demo](https://harrisalexandre.github.io/preco-facil-br/)): apps e sites web.
-
-Os repositórios dos produtos acima são privados por serem comerciais; posso mostrar código sob demanda.
+| [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site) | Meu site e portfólio (React, Vite, Tailwind). | [Ver](https://www.harrisalexandre.com.br) |
+| [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br) | SaaS para gerar cartazes promocionais para o varejo. | [Demo](https://harrisalexandre.github.io/preco-facil-br/) |
+| [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) | Distribuição de turmas, professores e salas, com painel admin e tela pública para TV. | [Demo](https://harrisalexandre.github.io/sala-certa-cna/) |
+| [editor-markdown](https://github.com/harrisalexandre/editor-markdown) | Caderno: editor de livros em Markdown que roda inteiro no navegador (TypeScript). | [Demo](https://harrisalexandre.github.io/editor-markdown/) |
+| [pro-saude](https://github.com/harrisalexandre/pro-saude) | Por Perto ProSaúde: app acessível que aproxima idosos, família e rede de atendimento (React, Supabase). | [Demo](https://harrisalexandre.github.io/pro-saude/) |
+| [qr-code-generator](https://github.com/harrisalexandre/qr-code-generator) | Gerador de QR Code a partir de qualquer link. | [Demo](https://harrisalexandre.github.io/qr-code-generator/) |
+| [arteDescomplicada](https://github.com/harrisalexandre/arteDescomplicada) | Gera pinturas numeradas em SVG a partir de qualquer imagem. | [Demo](https://harrisalexandre.github.io/arteDescomplicada/) |
+| [mundocraft](https://github.com/harrisalexandre/mundocraft) | Projeto em JavaScript com foco em arquitetura escalável. | [Demo](https://harrisalexandre.github.io/mundocraft/) |
+| [eternal-stone-game](https://github.com/harrisalexandre/eternal-stone-game) | Jogo mobile de estratégia contemplativa em C#. | |
+| [o-tabuleiro-de-vasperna](https://github.com/harrisalexandre/o-tabuleiro-de-vasperna) | Ficção interativa com leitura online. | [Ler](https://harrisalexandre.github.io/o-tabuleiro-de-vasperna/) |
 
 ## Tecnologias
 
@@ -54,5 +50,8 @@ Os repositórios dos produtos acima são privados por serem comerciais; posso mo
 [LinkedIn](https://www.linkedin.com/in/harris-alexandre/) · [Site](https://www.harrisalexandre.com.br) · [Instagram](https://www.instagram.com/_harrisalexandre/)
 
 <div align="center">
-  <img src="https://github.com/harrisalexandre/harrisalexandre/blob/output/github-contribution-grid-snake.svg" alt="Gráfico de contribuições animado"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harrisalexandre/harrisalexandre/output/snake-dark.svg">
+    <img alt="Gráfico de contribuições animado" src="https://raw.githubusercontent.com/harrisalexandre/harrisalexandre/output/snake.svg">
+  </picture>
 </div>
