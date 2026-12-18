@@ -27,7 +27,7 @@ Engenheiro de software com 4+ anos em integrações (MuleSoft) e back-end, em pr
 - [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site): meu site/portfólio (React, Vite, Tailwind).
 - [editor-markdown](https://github.com/harrisalexandre/editor-markdown): editor de Markdown em TypeScript.
 - [qr-code-generator](https://github.com/harrisalexandre/qr-code-generator): gerador de QR Code.
-- [pro-saude](https://github.com/harrisalexandre/pro-saude) · [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) · [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br): apps e sites web.
+- [pro-saude](https://github.com/harrisalexandre/pro-saude) · [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) ([demo](https://harrisalexandre.github.io/sala-certa-cna/)) · [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br): apps e sites web.
 
 Os repositórios dos produtos acima são privados por serem comerciais; posso mostrar código sob demanda.
 
