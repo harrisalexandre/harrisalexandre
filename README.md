@@ -12,11 +12,54 @@
 
 Engenheiro de software com 4+ anos em integrações (MuleSoft) e back-end, em projetos de grande porte nos setores financeiro e logístico: arquitetura de APIs, segurança (OWASP), padrões de integração e práticas ágeis. Fora do trabalho, construo e opero meus próprios produtos, da ideia ao código, do design à publicação.
 
-## Projetos públicos
+## Cases em produção
+
+Produtos no ar, com domínio próprio.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.porpertoagenda.com.br">Por Perto Agenda</a></h3>
+      <sub><code>porpertoagenda.com.br</code></sub><br>
+      SaaS de agenda, pacientes e lembretes automáticos no WhatsApp para clínicas e consultórios. Assinatura com Stripe.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.karatesantiago.com.br/">Karatê Santiago</a></h3>
+      <sub><code>karatesantiago.com.br</code></sub><br>
+      Gestão completa de academia: alunos, mensalidades e eventos, com app na Play Store.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://www.alliancemarcas.com.br/">Alliance Marcas</a></h3>
+      <sub><code>alliancemarcas.com.br</code></sub><br>
+      Site e comunicação de uma empresa de registro de marcas com mais de 600 clientes.
+    </td>
+    <td valign="top">
+      <h3><a href="https://dojoshotokanidle.com.br">Dojo Shotokan Idle</a></h3>
+      <sub><code>dojoshotokanidle.com.br</code></sub><br>
+      Jogo idle de karatê em arte voxel e pixel, com lutas online.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://www.devspell.com.br/">Devspell</a></h3>
+      <sub><code>devspell.com.br</code></sub><br>
+      Jogo mobile de magos programadores, em testes fechados na Play Store.
+    </td>
+    <td valign="top">
+      <h3><a href="https://www.harrisalexandre.com.br">Meu site</a></h3>
+      <sub><code>harrisalexandre.com.br</code></sub><br>
+      Portfólio e serviços de engenharia de software, design e estratégia digital.
+    </td>
+  </tr>
+</table>
+
+## Outros projetos públicos
 
 | Projeto | O que é | Link |
 |---|---|---|
-| [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site) | Meu site e portfólio (React, Vite, Tailwind). | [Ver](https://www.harrisalexandre.com.br) |
+| [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site) | Código do meu site (React, Vite, Tailwind). | [Ver](https://www.harrisalexandre.com.br) |
 | [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br) | SaaS para gerar cartazes promocionais para o varejo. | [Demo](https://harrisalexandre.github.io/preco-facil-br/) |
 | [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) | Distribuição de turmas, professores e salas, com painel admin e tela pública para TV. | [Demo](https://harrisalexandre.github.io/sala-certa-cna/) |
 | [editor-markdown](https://github.com/harrisalexandre/editor-markdown) | Caderno: editor de livros em Markdown que roda inteiro no navegador (TypeScript). | [Demo](https://harrisalexandre.github.io/editor-markdown/) |
