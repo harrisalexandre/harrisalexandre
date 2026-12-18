@@ -1,35 +1,58 @@
-## Hello World! I'm Harris Alexandre 👋
+# Harris Alexandre
 
-### 💡 About me
+**Engenheiro de Software · Integrações, APIs e produtos web/mobile**
+16 anos em tecnologia · Brasil · Aberto a oportunidades
 
-Desenvolvedor com sólida experiência em integrações de sistemas, APIs e soluções escaláveis, atuando há mais de 4 anos com Mulesoft e desenvolvimento back-end. Possuo forte domínio em arquitetura de APIs, segurança, padrões de integração e práticas ágeis. Com complementariedade técnica em Java, Spring Boot, segurança OWASP, AWS Cloud, dados e front-end moderno (React, TypeScript). Destaque para atuação em projetos de grande porte no setor financeiro e logístico, com perfil analítico, comunicação clara e foco em eficiência e resultados.
+[![Site](https://img.shields.io/badge/site-harrisalexandre.com.br-111?style=flat-square)](https://www.harrisalexandre.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harris--alexandre-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harris-alexandre/)
 
+> **EN:** Software engineer with 16 years in tech. 4+ years in enterprise integration (MuleSoft) and back-end for finance and logistics, and I also ship complete products end to end: SaaS, mobile apps and games.
 
-🧠 **Hard skills**:  
-- Fullstack: Mulesoft, Java, Node.js, React, TypeScript
-- Cloud & DevOps: MongoDB Atlas, Vercel, Heroku, CI/CD pipelines
-- Testes: Jest, Testing Library, Cypress
-- Design System & UX: Tailwind, Radix UI, Framer Motion
-- APIs: RESTful, Microservices, Mulesoft
-- Infraestrutura modular e escalável
+## Sobre
 
----
+Engenheiro de software com 4+ anos em integrações (MuleSoft) e back-end, em projetos de grande porte nos setores financeiro e logístico: arquitetura de APIs, segurança (OWASP), padrões de integração e práticas ágeis. Fora do trabalho, construo e opero meus próprios produtos, da ideia ao código, do design à publicação.
 
-### 💻 Technologies I work with
+## Produtos que construí e mantenho
 
-<div style="display: inline_block"><br>
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Por Perto Agenda](https://www.porpertoagenda.com.br) | SaaS de agenda, pacientes e lembretes automáticos no WhatsApp para clínicas e consultórios. Em produção, com cobrança por assinatura. | TypeScript, Supabase, Stripe |
+| [Karatê Santiago](https://www.karatesantiago.com.br/) | Gestão completa de academia: alunos, mensalidades, eventos e app publicado na Play Store. | TypeScript, Supabase, Android |
+| [Alliance Marcas](https://www.alliancemarcas.com.br/) | Site e comunicação de uma empresa de registro de marcas com mais de 600 clientes. | TypeScript, React |
+| Dojo Shotokan Idle | Jogo idle de karatê em arte voxel e pixel. | TypeScript |
+| Devspell | Jogo mobile de magos programadores, em testes fechados na Play Store. | JavaScript |
 
-  <img align="center" alt="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="NodeJS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">  
-  <img align="center" alt="MongoDB" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
-<img align="center" alt="React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="TypeScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+## Código aberto
 
-</div>
+- [harris-alexandre-site](https://github.com/harrisalexandre/harris-alexandre-site): meu site/portfólio (React, Vite, Tailwind).
+- [editor-markdown](https://github.com/harrisalexandre/editor-markdown): editor de Markdown em TypeScript.
+- [qr-code-generator](https://github.com/harrisalexandre/qr-code-generator): gerador de QR Code.
+- [pro-saude](https://github.com/harrisalexandre/pro-saude) · [sala-certa-cna](https://github.com/harrisalexandre/sala-certa-cna) · [preco-facil-br](https://github.com/harrisalexandre/preco-facil-br): apps e sites web.
 
----
+Os repositórios dos produtos acima são privados por serem comerciais; posso mostrar código sob demanda.
+
+## Tecnologias
+
+**Back-end e integrações:** MuleSoft, Java, Spring Boot, Node.js, APIs REST, microsserviços, OWASP
+**Front-end e mobile:** React, TypeScript, Tailwind, Radix UI, Framer Motion, Android
+**Dados e cloud:** PostgreSQL, Supabase, MongoDB Atlas, AWS, Vercel, Render, CI/CD
+**Testes:** Jest, Testing Library, Cypress
+**Pagamentos e mensageria:** Stripe, WhatsApp
+
+<p>
+  <img height="30" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+  <img height="30" alt="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+  <img height="30" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+  <img height="30" alt="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+  <img height="30" alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+  <img height="30" alt="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+  <img height="30" alt="AWS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+</p>
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/harris-alexandre/) · [Site](https://www.harrisalexandre.com.br) · [Instagram](https://www.instagram.com/_harrisalexandre/)
 
 <div align="center">
-  <img src="https://github.com/harrisalexandre/harrisalexandre/blob/output/github-contribution-grid-snake.svg" alt="snake animation"/>
+  <img src="https://github.com/harrisalexandre/harrisalexandre/blob/output/github-contribution-grid-snake.svg" alt="Gráfico de contribuições animado"/>
 </div>
